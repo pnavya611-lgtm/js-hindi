@@ -10,7 +10,11 @@ let age=18
 // undefined =>
 // symbol =>unique
 
+
+
+
 console.log(typeof null) // output= object
 console.log(typeof undefined)// output= undefined
 console.log(typeof age)// output=number
+
 
